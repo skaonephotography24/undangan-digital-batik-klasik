@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#2a3c55"/>
+      <stop offset="100%" stop-color="#1a2638"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#bg)"/>
+  <g fill="none" stroke="#C79A3B" opacity="0.12">
+    <pattern id="p" width="120" height="120" patternUnits="userSpaceOnUse">
+      <ellipse cx="60" cy="60" rx="36" ry="36"/><ellipse cx="60" cy="60" rx="18" ry="18"/>
+      <path d="M6 60 Q24 40 60 60 Q24 80 6 60 Z"/><path d="M114 60 Q96 40 60 60 Q96 80 114 60 Z"/>
+      <path d="M60 6 Q40 24 60 60 Q80 24 60 6 Z"/><path d="M60 114 Q40 96 60 60 Q80 96 60 114 Z"/>
+    </pattern>
+    <rect width="1200" height="1600" fill="url(#p)"/>
+  </g>
+  <g opacity="0.18" fill="#E8D7B0">
+    <ellipse cx="600" cy="980" rx="420" ry="180"/>
+    <path d="M420 980 C420 780 500 680 600 640 C700 680 780 780 780 980 Z"/>
+  </g>
+  <text x="600" y="1500" font-family="Georgia,serif" font-size="28" fill="#C79A3B" text-anchor="middle" opacity="0.35" letter-spacing="12">BATIK KLASIK</text>
+</svg>

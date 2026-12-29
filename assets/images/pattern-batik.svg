@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <style>
+      .s{fill:none;stroke:#8A4B2A;stroke-width:1}
+      .g{fill:none;stroke:#C79A3B;stroke-width:0.7}
+      .d{fill:#8A4B2A}
+    </style>
+  </defs>
+  <rect width="240" height="240" fill="none"/>
+  <g opacity="0.55">
+    <g transform="translate(60,60)">
+      <g class="s"><ellipse rx="36" ry="36"/><ellipse rx="24" ry="24"/><ellipse rx="12" ry="12"/>
+      <path d="M-54 0 Q-36 -20 0 0 Q-36 20 -54 0 Z"/><path d="M54 0 Q36 -20 0 0 Q36 20 54 0 Z"/>
+      <path d="M0 -54 Q-20 -36 0 0 Q20 -36 0 -54 Z"/><path d="M0 54 Q-20 36 0 0 Q20 36 0 54 Z"/></g>
+      <g class="g"><ellipse rx="30" ry="30"/></g>
+      <g class="d" opacity="0.8"><circle cx="-34" cy="-34" r="2.3"/><circle cx="34" cy="-34" r="2.3"/><circle cx="-34" cy="34" r="2.3"/><circle cx="34" cy="34" r="2.3"/><circle cx="0" cy="0" r="2"/></g>
+    </g>
+    <g transform="translate(180,60)">
+      <g class="s"><ellipse rx="36" ry="36"/><ellipse rx="24" ry="24"/><ellipse rx="12" ry="12"/>
+      <path d="M-54 0 Q-36 -20 0 0 Q-36 20 -54 0 Z"/><path d="M54 0 Q36 -20 0 0 Q36 20 54 0 Z"/>
+      <path d="M0 -54 Q-20 -36 0 0 Q20 -36 0 -54 Z"/><path d="M0 54 Q-20 36 0 0 Q20 36 0 54 Z"/></g>
+      <g class="g"><ellipse rx="30" ry="30"/></g>
+      <g class="d" opacity="0.8"><circle cx="-34" cy="-34" r="2.3"/><circle cx="34" cy="-34" r="2.3"/><circle cx="-34" cy="34" r="2.3"/><circle cx="34" cy="34" r="2.3"/><circle cx="0" cy="0" r="2"/></g>
+    </g>
+    <g transform="translate(60,180)">
+      <g class="s"><ellipse rx="36" ry="36"/><ellipse rx="24" ry="24"/><ellipse rx="12" ry="12"/>
+      <path d="M-54 0 Q-36 -20 0 0 Q-36 20 -54 0 Z"/><path d="M54 0 Q36 -20 0 0 Q36 20 54 0 Z"/>
+      <path d="M0 -54 Q-20 -36 0 0 Q20 -36 0 -54 Z"/><path d="M0 54 Q-20 36 0 0 Q20 36 0 54 Z"/></g>
+      <g class="g"><ellipse rx="30" ry="30"/></g>
+      <g class="d" opacity="0.8"><circle cx="-34" cy="-34" r="2.3"/><circle cx="34" cy="-34" r="2.3"/><circle cx="-34" cy="34" r="2.3"/><circle cx="34" cy="34" r="2.3"/><circle cx="0" cy="0" r="2"/></g>
+    </g>
+    <g transform="translate(180,180)">
+      <g class="s"><ellipse rx="36" ry="36"/><ellipse rx="24" ry="24"/><ellipse rx="12" ry="12"/>
+      <path d="M-54 0 Q-36 -20 0 0 Q-36 20 -54 0 Z"/><path d="M54 0 Q36 -20 0 0 Q36 20 54 0 Z"/>
+      <path d="M0 -54 Q-20 -36 0 0 Q20 -36 0 -54 Z"/><path d="M0 54 Q-20 36 0 0 Q20 36 0 54 Z"/></g>
+      <g class="g"><ellipse rx="30" ry="30"/></g>
+      <g class="d" opacity="0.8"><circle cx="-34" cy="-34" r="2.3"/><circle cx="34" cy="-34" r="2.3"/><circle cx="-34" cy="34" r="2.3"/><circle cx="34" cy="34" r="2.3"/><circle cx="0" cy="0" r="2"/></g>
+    </g>
+    <g class="d" opacity="0.5">
+      <circle cx="120" cy="120" r="2.2"/><circle cx="0" cy="120" r="2.2"/><circle cx="240" cy="120" r="2.2"/>
+      <circle cx="120" cy="0" r="2.2"/><circle cx="120" cy="240" r="2.2"/>
+    </g>
+  </g>
+</svg>

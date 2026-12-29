@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1067">
+  <defs><linearGradient id="gg" x1="0" y1="0" x2="0.3" y2="1">
+    <stop offset="0%" stop-color="#e8dcc6"/><stop offset="100%" stop-color="#cdb894"/></linearGradient></defs>
+  <rect width="800" height="1067" fill="url(#gg)"/>
+  <g fill="none" stroke="#8A4B2A" opacity="0.10"><pattern id="gp" width="120" height="120" patternUnits="userSpaceOnUse">
+    <ellipse cx="60" cy="60" rx="34" ry="34"/><ellipse cx="60" cy="60" rx="16" ry="16"/>
+  </pattern><rect width="800" height="1067" fill="url(#gp)"/></g>
+  <g opacity="0.25" fill="#5a3a28">
+    <circle cx="400" cy="380" r="110"/><path d="M220 1067 C220 760 280 640 400 600 C520 640 580 760 580 1067 Z"/>
+  </g>
+  <text x="400" y="1000" font-family="Georgia,serif" font-size="24" fill="#8A4B2A" text-anchor="middle" opacity="0.4" letter-spacing="8">MEMPELAI PRIA</text>
+</svg>
